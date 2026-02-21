@@ -1,0 +1,321 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;   /* allow page to grow */
+    background: url('images/space.png');
+    background-size: cover;
+    color: white;
+    font-family: sans-serif;
+}
+
+/* ========================= TITLE ========================= */
+
+h1{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-weight: 100;
+    font-size: 40px;
+    text-shadow: 0 0 10px #000000;
+    margin: 0;
+}
+
+/* ========================= SUN ========================= */
+
+#sun{
+    position: absolute;
+    z-index: 1000;
+    width: 160px;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ========================= ORBIT CLICK FIX ========================= */
+/* Allows clicking labels through orbit rings */
+
+#mercury-orbit,
+#venus-orbit,
+#earth-orbit,
+#mars-orbit,
+#jupiter-orbit,
+#saturn-orbit,
+#uranus-orbit,
+#neptune-orbit{
+    pointer-events: none;
+}
+
+/* ========================= MERCURY ========================= */
+
+#mercury {
+    width: 34px;
+    height: 34px;
+    margin: 7px;
+    z-index: 1000;
+}
+
+#mercury-orbit {
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    bottom: 0px;
+    left: 50%;
+    margin-left: -85px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 2s linear infinite;
+}
+
+#mercury-label{ bottom: 169px; }
+
+/* ========================= VENUS ========================= */
+
+#venus {
+    width: 42px;
+    height: 42px;
+    margin: 13px;
+    z-index: 1000;
+}
+
+#venus-orbit {
+    position: absolute;
+    width: 255px;
+    height: 255px;
+    bottom: -51px;
+    left: 50%;
+    margin-left: -127px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 4s linear infinite;
+}
+
+#venus-label{ bottom: 203px; }
+
+/* ========================= EARTH ========================= */
+
+#earth {
+    width: 42px;
+    height: 42px;
+    margin: 31px;
+    z-index: 1000;
+    animation: spin-right 3s linear infinite;
+}
+
+#earth-orbit {
+    position: absolute;
+    width: 348px;
+    height: 348px;
+    bottom: -98px;
+    left: 50%;
+    margin-left: -174px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 5s linear infinite;
+}
+
+#earth-label{ bottom: 249px; }
+
+/* ========================= MARS ========================= */
+
+#mars {
+    width: 32px;
+    height: 32px;
+    margin: 47px;
+    z-index: 1000;
+    animation: spin-right 3s linear infinite;
+}
+
+#mars-orbit {
+    position: absolute;
+    width: 432px;
+    height: 432px;
+    bottom: -139px;
+    left: 50%;
+    margin-left: -216px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 4s linear infinite;
+}
+
+#mars-label{ bottom: 292px; }
+
+/* ========================= JUPITER ========================= */
+
+#jupiter{
+    width: 85px;
+    height: 85px;
+    margin: 38px;
+    z-index: 1000;
+    animation: spin-right 10s linear infinite;
+}
+
+#jupiter-orbit{
+    position: absolute;
+    width: 557px;
+    height: 557px;
+    bottom: -202px;
+    left: 50%;
+    margin-left: -279px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 10s linear infinite;
+}
+
+#jupiter-label{ bottom: 354px; }
+
+/* ========================= SATURN ========================= */
+
+#saturn{
+    width: 94px;
+    margin: 72px;
+    z-index: 1000;
+    animation: spin-right 13s linear infinite;
+}
+
+#saturn-orbit{
+    position: absolute;
+    width: 744px;
+    height: 744px;
+    bottom: -296px;
+    left: 50%;
+    margin-left: -372px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 13s linear infinite;
+}
+
+#saturn-label{ bottom: 447px; }
+
+/* ========================= URANUS ========================= */
+
+#uranus{
+    width: 56px;
+    height: 56px;
+    margin: 102px;
+    z-index: 1000;
+    animation: spin-right 8s linear infinite;
+}
+
+#uranus-orbit{
+    position: absolute;
+    width: 902px;
+    height: 902px;
+    bottom: -375px;
+    left: 50%;
+    margin-left: -451px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 15s linear infinite;
+}
+
+#uranus-label{ bottom: 526px; }
+
+/* ========================= NEPTUNE ========================= */
+
+#neptune{
+    width: 56px;
+    height: 56px;
+    margin: 121px;
+    z-index: 1000;
+}
+
+#neptune-orbit{
+    position: absolute;
+    width: 1023px;
+    height: 1023px;
+    bottom: -435px;
+    left: 50%;
+    margin-left: -511px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 14s linear infinite;
+}
+
+#neptune-label{ bottom: 587px; }
+
+/* ========================= LABELS ========================= */
+
+.label-box{
+    position: absolute;
+    width: 180px;
+    left: 50%;
+    margin-left: -90px;
+    text-align: center;
+    font-weight: 100;
+    z-index: 3000; /* above everything */
+}
+
+.label-box a{
+    text-decoration: none;
+    color: white;
+}
+
+.label-box a:hover{
+    text-decoration: underline;
+}
+
+/* ========================= BOTTOM TABS ========================= */
+
+#tabs-bottom{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.9);
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    z-index: 4000;
+}
+
+#tabs-bottom a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+#tabs-bottom a:hover{
+    text-decoration: underline;
+}
+
+/* ========================= ANIMATIONS ========================= */
+
+@keyframes spin-left{
+    100%{ transform: rotate(-360deg); }
+}
+
+@keyframes spin-right{
+    100%{ transform: rotate(360deg); }
+}
+
+/* ========================= PLANET PAGE LAYOUT ========================= */
+
+#main{
+    position: relative;
+    padding-bottom: 120px;  /* space for bottom tabs */
+}
+
+#content{
+    max-width: 900px;
+    margin: 120px auto 40px auto;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.75);
+    border-radius: 15px;
+    line-height: 1.6;
+}
+
+#content h1{
+    position: static;
+    margin-top: 0;
+}
+
+#content h3{
+    margin-top: 30px;
+}
+
+#video{
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
